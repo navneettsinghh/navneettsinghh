@@ -38,14 +38,25 @@ I enjoy connecting the entire product lifecycle: understanding a problem, shapin
 
 ## 03 / SELECTED WORK
 
-| Project | Focus |
-|---|---|
-| [NeuroWeave-AI](https://github.com/navneettsinghh/NeuroWeave-AI) | AI and connected workflow experimentation |
-| [ProductForge-X](https://github.com/navneettsinghh/ProductForge-X) | Product-building and development tooling |
-| [AutoCareer](https://github.com/navneettsinghh/AutoCareer) | Career workflow automation |
-| [NOS-X-portfolio](https://github.com/navneettsinghh/NOS-X-portfolio) | Experimental portfolio interface |
-| [Whisper-Ai-Wall](https://github.com/navneettsinghh/Whisper-Ai-Wall) | AI-enabled creative web experience |
-| [Portfolio](https://github.com/navneettsinghh/Portfolio) | Portfolio and frontend engineering |
+| Project | Focus | Source |
+|---|---|---|
+| [Personal Portfolio](https://github.com/navneettsinghh/Portfolio) | Standalone personal website | Public |
+| [SupportOS](https://github.com/navneettsinghh/Support-os) | Interactive customer-support workspace prototype | Public |
+| [NeuroWeave-AI](https://github.com/navneettsinghh/NeuroWeave-AI) | AI and connected workflow experimentation | Public |
+| [NOS-X Portfolio](https://github.com/navneettsinghh/NOS-X-portfolio) | Experimental portfolio interface | Public |
+| [Whisper AI Wall](https://github.com/navneettsinghh/Whisper-Ai-Wall) | AI-enabled creative web experience | Public |
+| [AutoCareer](https://github.com/navneettsinghh/AutoCareer) | Career workflow automation | Private |
+| [Viral Content AI](https://github.com/navneettsinghh/Viral-Content-AI) | AI-assisted content application | Private |
+| [LifeNarrator](https://github.com/navneettsinghh/LifeNarrator) | AI narrative application | Private |
+| [AI Proposal Generator](https://github.com/navneettsinghh/Ai-proposal-generator) | Freelancer proposal web application | Private |
+| [ProductForge-X](https://github.com/navneettsinghh/ProductForge-X) | AI digital-product generation | Private |
+| [Illustrate-AI](https://github.com/navneettsinghh/Illustrate-AI) | AI illustration web application | Private |
+| [Forever Us](https://github.com/navneettsinghh/forever-us-app) | Private Next.js application | Private |
+| [NSD Portfolio](https://github.com/navneettsinghh/NSD-portfolio) | Experimental portfolio workspace | Private |
+
+**[Explore the complete Website & Web App Showcase →](WEBSITE-SHOWCASE.md)**
+
+The showcase also documents client website work (Haveli, Posh Plates and Elegant Interiors), brand/storefront projects, and concepts. It distinguishes source repositories from work that still needs to be published or deployed.
 
 ## 04 / TECHNOLOGY
 
